@@ -1,4 +1,5 @@
 # Taps
+tap 'heyderekj/dinky', 'https://github.com/heyderekj/dinky'
 tap 'shivammathur/php'
 tap 'shivammathur/extensions'
 
@@ -136,6 +137,7 @@ if OS.mac?
     cask 'betterdisplay'                # Display management tool
     cask 'boop'                         # Scriptable scratchpad for developers
     cask 'bruno'                        # Open source IDE for exploring and testing APIs
+    cask 'heyderekj/dinky/dinky'
     cask 'dockdoor'                     # Window peeking utility app
     cask 'easydmg'                      # One click DMG installs
     cask 'finetune'                     # Per-application volume mixer, equalizer, and audio router
