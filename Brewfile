@@ -183,7 +183,7 @@ if OS.mac?
     cask 'tableplus'                    # Native GUI tool for relational databases
     cask 'tablepro'                     # Native database client for many database types
     cask 'tailscale-app'                # Mesh VPN based on WireGuard
-    cask 'abue-ammar/tinycast/tinycast' # Tiny, fully native launcher, hotkeys, and clipboard history
+    cask 'tinycast'                     # Tiny, fully native launcher, hotkeys, and clipboard history
     cask 'transmit'                     # File transfer application
     cask 'tweakphp/tap/tweakphp'        # Desktop application with a code editor to tweak your PHP code
     cask 'utm'                          # Virtual machines UI using QEMU
