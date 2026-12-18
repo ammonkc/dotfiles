@@ -126,6 +126,7 @@ if OS.mac?
     cask 'claude-code'          # Terminal-based AI coding assistant
     cask 'codex'                # OpenAI's coding agent that runs in your terminal
     cask 'opencode-desktop'     # AI coding agent desktop client
+    cask 'raycast-agents'       # Client for AI coding agents
     cask 'stablyai/orca/orca'   # IDE for orchestrating AI coding agents across terminals and worktrees
     cask 'zed'                  # Agentic code editor
 
