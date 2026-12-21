@@ -180,6 +180,7 @@ if OS.mac?
     cask 'driceroland/tap/search'       # Browser with nothing in the way
     cask 'saffsanity/sill/sill'         # Streams windows to an iPhone or iPad with touch, Pencil and keyboard control
     cask 'slack'                        # Team communication and collaboration software
+    cask 'anomalyco/tap/spaceman'       #
     cask 'stats'                        # System monitor for the menu bar
     cask 'subler'                       # Mux and tag mp4 files
     cask 'tableplus'                    # Native GUI tool for relational databases
